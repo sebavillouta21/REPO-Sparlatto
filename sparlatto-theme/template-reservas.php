@@ -38,13 +38,24 @@ get_header();
 <span class="material-symbols-outlined text-emerald-700 text-xl mt-0.5">phone_iphone</span>
 <div>
 <p class="font-semibold text-brand-charcoal">Atención Telefónica &amp; WhatsApp</p>
-<p class="text-brand-muted text-xs">+56 9 9885 9205 / +56 9 5790 5804</p>
+<p class="text-brand-muted text-xs">+56 9 5790 5804</p>
 </div>
 </div>
 </div>
 </div>
 <!-- Right Reservation Form -->
 <div class="lg:col-span-7">
+<!-- Tabs -->
+<div class="flex items-center gap-2 mb-6">
+<button aria-selected="true" class="reserva-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-brand-primary text-white shadow-sm" data-tab="reserva" id="tabBtnReserva" type="button">
+<span class="material-symbols-outlined text-lg">event_seat</span>
+<span>Reservar Mesa</span>
+</button>
+<button aria-selected="false" class="reserva-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-brand-muted border border-brand-border hover:border-brand-primary/40" data-tab="cotizacion" id="tabBtnCotizacion" type="button">
+<span class="material-symbols-outlined text-lg">request_quote</span>
+<span>Realizar Cotización</span>
+</button>
+</div>
 <form class="space-y-5" id="reservationForm">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
 <div>
@@ -79,10 +90,6 @@ get_header();
 </select>
 </div>
 </div>
-<div>
-<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Ocasión o Preferencia Especial (Opcional)</label>
-<textarea class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-subtle focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" placeholder="Celebración de cumpleaños, mesa interior o terraza..." rows="3"></textarea>
-</div>
 <div class="pt-2">
 <button class="w-full py-3.5 rounded-full bg-brand-primary hover:bg-brand-primaryHover text-white text-sm font-semibold tracking-wide shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-brand-primary disabled:shadow-none" disabled="" id="submitBtn" type="submit">
 <span class="material-symbols-outlined text-lg">event_seat</span>
@@ -91,6 +98,51 @@ get_header();
 </div>
 <div class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium text-center" id="reservationSuccess">
                 ¡Solicitud recibida con éxito! Nuestro anfitrión te escribirá a WhatsApp para validar tu reserva.
+              </div>
+</form>
+<!-- FORMULARIO DE COTIZACIÓN -->
+<form class="hidden space-y-5" id="cotizacionForm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Nombre Completo</label>
+<input class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-subtle focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizNombreInput" placeholder="Ej. Camila Morales" required="" type="text">
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Teléfono / WhatsApp</label>
+<input class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-subtle focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizTelefonoInput" placeholder="+56 9 1234 5678" required="" type="tel">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Tipo de Cotización</label>
+<select class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizTipoInput" required="">
+<option disabled="" selected="" value="">Selecciona...</option>
+<option>Evento en el local (cumpleaños, aniversario, etc.)</option>
+<option>Otro</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Fecha Tentativa</label>
+<input class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizFechaInput" min="<?php echo esc_attr(date('Y-m-d')); ?>" required="" type="date">
+<p class="hidden text-[11px] text-red-600 mt-1" id="cotizFechaError">Elige una fecha desde hoy en adelante.</p>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Cantidad de Personas o Pedido</label>
+<input class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-subtle focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizCantidadInput" placeholder="Ej. 40 personas / 30 pizzas para oficina" required="" type="text">
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2">Detalles y Preferencias</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-brand-cream/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-subtle focus:bg-white focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-all" id="cotizDetalleInput" placeholder="Cuéntanos sobre tu evento o pedido: presupuesto estimado, tipo de menú, horario, etc." required="" rows="3"></textarea>
+</div>
+<div class="pt-2">
+<button class="w-full py-3.5 rounded-full bg-brand-primary hover:bg-brand-primaryHover text-white text-sm font-semibold tracking-wide shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-brand-primary disabled:shadow-none" disabled="" id="cotizSubmitBtn" type="submit">
+<span class="material-symbols-outlined text-lg">request_quote</span>
+<span>Solicitar Cotización</span>
+</button>
+</div>
+<div class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium text-center" id="cotizacionSuccess">
+                ¡Solicitud recibida con éxito! Nuestro equipo te contactará por WhatsApp para coordinar tu cotización.
               </div>
 </form>
 </div>
@@ -110,11 +162,34 @@ get_header();
     var telefonoInput = document.getElementById('telefonoInput');
     var comensalesInput = document.getElementById('comensalesInput');
     var submitBtn = document.getElementById('submitBtn');
+    var tabBtnReserva = document.getElementById('tabBtnReserva');
+    var tabBtnCotizacion = document.getElementById('tabBtnCotizacion');
+    var cotizacionForm = document.getElementById('cotizacionForm');
     if (!form) return;
+
+    var TAB_ACTIVA = 'reserva-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-brand-primary text-white shadow-sm';
+    var TAB_INACTIVA = 'reserva-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-brand-muted border border-brand-border hover:border-brand-primary/40';
+
+    function activarTab(tab) {
+        var esReserva = tab === 'reserva';
+        form.classList.toggle('hidden', !esReserva);
+        if (cotizacionForm) cotizacionForm.classList.toggle('hidden', esReserva);
+        if (tabBtnReserva) {
+            tabBtnReserva.className = esReserva ? TAB_ACTIVA : TAB_INACTIVA;
+            tabBtnReserva.setAttribute('aria-selected', esReserva);
+        }
+        if (tabBtnCotizacion) {
+            tabBtnCotizacion.className = !esReserva ? TAB_ACTIVA : TAB_INACTIVA;
+            tabBtnCotizacion.setAttribute('aria-selected', !esReserva);
+        }
+    }
+
+    if (tabBtnReserva) tabBtnReserva.addEventListener('click', function () { activarTab('reserva'); });
+    if (tabBtnCotizacion) tabBtnCotizacion.addEventListener('click', function () { activarTab('cotizacion'); });
 
     var HORA_MIN = '10:00';
     var HORA_MAX = '23:30';
-    var WHATSAPP_LOCAL = '56998859205';
+    var WHATSAPP_LOCAL = '56957905804';
     var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
     function formatearFecha(valor) {
@@ -213,6 +288,80 @@ get_header();
             if (successNotice) successNotice.classList.add('hidden');
         }, 5000);
     });
+
+    var cotizNombreInput = document.getElementById('cotizNombreInput');
+    var cotizTelefonoInput = document.getElementById('cotizTelefonoInput');
+    var cotizTipoInput = document.getElementById('cotizTipoInput');
+    var cotizFechaInput = document.getElementById('cotizFechaInput');
+    var cotizFechaError = document.getElementById('cotizFechaError');
+    var cotizCantidadInput = document.getElementById('cotizCantidadInput');
+    var cotizDetalleInput = document.getElementById('cotizDetalleInput');
+    var cotizSubmitBtn = document.getElementById('cotizSubmitBtn');
+    var cotizSuccess = document.getElementById('cotizacionSuccess');
+
+    if (cotizacionForm) {
+        function cotizFechaEsValida() {
+            if (!cotizFechaInput.value) return false;
+            return cotizFechaInput.value >= cotizFechaInput.min;
+        }
+
+        function cotizFormularioCompleto() {
+            return cotizNombreInput.value.trim() !== '' &&
+                cotizTelefonoInput.value.trim() !== '' &&
+                cotizTipoInput.value !== '' &&
+                cotizFechaEsValida() &&
+                cotizCantidadInput.value.trim() !== '' &&
+                cotizDetalleInput.value.trim() !== '';
+        }
+
+        function actualizarBotonCotizacion() {
+            if (cotizSubmitBtn) cotizSubmitBtn.disabled = !cotizFormularioCompleto();
+        }
+
+        [cotizNombreInput, cotizTelefonoInput, cotizTipoInput, cotizFechaInput, cotizCantidadInput, cotizDetalleInput].forEach(function (campo) {
+            if (!campo) return;
+            campo.addEventListener('input', actualizarBotonCotizacion);
+            campo.addEventListener('change', actualizarBotonCotizacion);
+        });
+
+        actualizarBotonCotizacion();
+
+        cotizFechaInput.addEventListener('input', function () {
+            var valido = !cotizFechaInput.value || cotizFechaEsValida();
+            cotizFechaInput.classList.toggle('border-red-500', !valido);
+            if (cotizFechaError) cotizFechaError.classList.toggle('hidden', valido);
+        });
+
+        cotizacionForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            if (!cotizFechaEsValida()) {
+                if (cotizFechaError) cotizFechaError.classList.remove('hidden');
+                cotizFechaInput.classList.add('border-red-500');
+                cotizFechaInput.focus();
+                return;
+            }
+
+            if (cotizFechaError) cotizFechaError.classList.add('hidden');
+            cotizFechaInput.classList.remove('border-red-500');
+
+            var nombre = cotizNombreInput.value.trim();
+            var tipo = cotizTipoInput.value;
+            var fecha = formatearFecha(cotizFechaInput.value);
+            var cantidad = cotizCantidadInput.value.trim();
+            var detalle = cotizDetalleInput.value.trim();
+            var mensaje = 'Soy ' + nombre + ' y me gustaría solicitar una cotización de ' + tipo + ' para el día ' + fecha + ', para ' + cantidad + '. Detalles: ' + detalle;
+            var url = 'https://wa.me/' + WHATSAPP_LOCAL + '?text=' + encodeURIComponent(mensaje);
+            window.open(url, '_blank');
+
+            if (cotizSuccess) cotizSuccess.classList.remove('hidden');
+            cotizacionForm.reset();
+            actualizarBotonCotizacion();
+            setTimeout(function () {
+                if (cotizSuccess) cotizSuccess.classList.add('hidden');
+            }, 5000);
+        });
+    }
 })();
 </script>
 <?php get_footer(); ?>
