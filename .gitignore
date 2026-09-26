@@ -1,0 +1,14 @@
+# Mockups HTML originales pre-WordPress (ya reemplazados por sparlatto-theme/)
+/inicio/
+/about-us/
+/carta/
+/decoracion/
+/reservas/
+/convert.js
+
+# Archivos pesados / redundantes (no los usa el sitio en funcionamiento)
+/sparlatto-theme.zip
+/CARTA SPARLATTO septiembre 2026 1 word.docx
+
+# Estado local de herramientas
+/.claude/
