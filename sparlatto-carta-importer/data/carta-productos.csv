@@ -1,88 +1,89 @@
-categoria;nombre_es;nombre_en;descripcion_es;descripcion_en;variante1;precio1;variante2;precio2;variante3;precio3;nota
-Pizzas;Pizza Napolitana;Neapolitan Pizza;Jamón, queso, tomate, aceitunas, orégano.;Ham, cheese, tomatoes, olives, oregano.;Individual;6500;Mediana;18500;Familiar;19500;
-Pizzas;Pizza Salame;Salami Pizza;Salame, queso, tomate, aceitunas, orégano.;Salami, cheese, tomatoes, olives, oregano.;Individual;7900;Mediana;19900;Familiar;20900;
-Pizzas;Pizza Camarón;Prawn Pizza;Queso, camarón, tomates, aceitunas, orégano.;Cheese, prawns, tomatoes, olives, oregano.;Individual;7900;Mediana;19900;Familiar;22900;
-Pizzas;Pizza Árabe;Arabian Pizza;Crudo de carne magra al limón, queso, tomates, aceitunas, orégano.;Beef tartar, cheese, tomatoes, olives, oregano.;Individual;7900;Mediana;19900;Familiar;20900;
-Pizzas;Pizza Champiñones;Mushroom Pizza;Queso, champiñón, aceitunas, orégano.;Cheese, mushrooms, olives, oregano.;Individual;7900;Mediana;18900;Familiar;19500;
-Pizzas;Pizza Palmito;Palm Hearts Pizza;Queso, palmito, aceitunas, orégano.;Cheese, palm hearts, tomatoes, olives, oregano.;Individual;7500;Mediana;18500;Familiar;19500;
-Pizzas;Pizza Ave;Chicken Pizza;Pollo, queso, tomates, aceitunas, orégano.;Chicken, cheese, tomatoes, olives, oregano.;Individual;6500;Mediana;18500;Familiar;19500;
-Pizzas;Pizza Vegetariana;Vegetarian Pizza;Queso, maíz, champiñones, porotos verdes.;Cheese, corn, mushrooms, green beans.;Individual;6900;Mediana;18900;Familiar;19900;
-Pizzas;Pizza Tártara;Tartara Pizza;Queso, carne a la plancha, tomates, aceitunas, orégano.;Cheese, grilled steak, tomatoes, olives, oregano.;Individual;7900;Mediana;19900;Familiar;20900;
-Pizzas;Pizza Surtida;Assorted Pizza;Queso, cebolla, champiñones, morrón, tocino, aceitunas.;Cheese, onion, mushrooms, capsicum, bacon, olives.;Individual;7500;Mediana;19500;Familiar;20900;
-Pizzas;Pizza Margarita;Margarita Pizza;Queso, huevo frito, tomate, aceitunas, jamón, orégano.;Cheese, fried egg, tomatoes, olives, ham, oregano.;Individual;7500;Mediana;18500;Familiar;19500;
-Pizzas;Pizza Piña;Pineapple Pizza;Queso, piña, crema, marrasquino, jamón.;Cheese, pineapple, cream, maraschino, ham.;Individual;7500;Mediana;18500;Familiar;19500;
-Pizzas;Pizza Española;Española Pizza;Queso, choricillos, tomate, orégano, aceitunas.;Cheese, chorizo, tomatoes, olives, oregano.;Individual;7500;Mediana;19900;Familiar;20500;
-Pizzas;Pizza Mixta;Mixed Pizza;Escoge 2 sabores a elección y arma la combinación de tu gusto.;Choose 2 flavors of your choice and build your own combination.;Mediana;19900;Familiar;20900;;;
-Pizzas;Pizza Mixta Camarón;Mixed Pizza with Prawn;Camarón más 1 sabor a elección.;Prawn plus 1 flavor of your choice.;Mediana;20900;Familiar;22900;;;
-Sandwiches;Churrasco Solo;Plain Grilled Steak;;;;4800;;;;;
-Sandwiches;Churrasco Palta;Grilled Steak with Avocado;;;;6900;;;;;
-Sandwiches;Churrasco Tomate;Grilled Steak with Tomatoes;;;;6900;;;;;
-Sandwiches;Churrasco Tomate Palta;Grilled Steak with Tomatoes and Avocado;;;;7900;;;;;
-Sandwiches;Churrasco Completo;Barbecued Steak Sandwich (Everything);Carne a la plancha, tomate, palta, lechuga, queso, porotos verdes, mayonesa.;Barbecued steak, tomatoes, avocado, lettuce, cheese, green beans, mayonnaise.;;10900;;;;;
-Sandwiches;Churrasco Sparlatto;Sparlatto Steak Sandwich;Carne a la plancha, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.;Grilled steak, onion, cheese, grilled bacon, avocado, pickle, toasted buttered bread, French fries.;;15900;;;;;
-Sandwiches;Chacarero;Chacarero Sandwich;Churrasco, tomates, porotos verdes, ají verde.;Grilled steak, tomatoes, green beans, green chili.;;7900;;;;;
-Sandwiches;Barros Luco;Grilled Steak with Melted Cheese;Churrasco, queso fundido.;Grilled steak, melted cheese.;;7900;;;;;
-Sandwiches;Barros Jarpa;Ham with Melted Cheese;Jamón, queso fundido.;Ham, melted cheese.;;7400;;;;;
-Sandwiches;Pollo Palta;Chicken and Avocado;;;;6900;;;;;
-Sandwiches;Pollo Tomate Palta;Chicken, Tomato and Avocado;;;;7500;;;;;
-Hamburguesas;Hamburguesa Sola;Plain Hamburger;;;;6000;;;;;
-Hamburguesas;Hamburguesa Queso;Cheese Hamburger;;;;8800;;;;;
-Hamburguesas;Hamburguesa Queso Palta;Cheese and Avocado Hamburger;;;;9700;;;;;
-Hamburguesas;Hamburguesa Sparlatto;Sparlatto Hamburger;Hamburguesa, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.;Hamburger, finely chopped onion, cheese, grilled bacon, avocado, pickles, toasted buttered bread, French fries.;;15900;;;;;
-Agregados;Agregados Fríos;Cold Side Dishes;Palta, tomate, porotos verdes, lechuga, cebolla, morrón, aceitunas, pepinillo.;Avocado, tomatoes, green beans, lettuce, onion, peppers, olives, pickles.;;;;;;Consultar valor
-Agregados;Agregados Calientes;Hot Side Dishes;Champiñones salteados, queso, tocino, jamón.;Sautéed mushrooms, cheese, bacon, ham.;;;;;;Consultar valor
-Agregados;Porción Papas Fritas;Portion of French Fries;;;;4400;;;;;
-Entradas y Tablas;Empanada de Queso o Pino;Cheese or "Pino" Empanada;;;;7900;;;;;
-Entradas y Tablas;Crudo al Plato;Raw Steak Tartar;Carne magra molida aliñada con jugo de limón, pimienta blanca, cebolla, cilantro, acompañado de tostadas con mantequilla.;Ground lean beef seasoned with lemon juice, white pepper, onion, cilantro, served with buttered toast.;;17900;;;;;
-Entradas y Tablas;Tabla de Crudos;Raw Steak Tartar Platter;Mini tostadas rellenas con crudo aliñado con limón, pimienta blanca, cebolla, cilantro.;Mini toasts filled with steak tartar seasoned with lemon, white pepper, onion, cilantro.;;19900;;;;;
-Entradas y Tablas;Tabla para Compartir;Sharing Platter;Trozos de queso, tomate cherry, choricillos salteados, camarones salteados al ajillo, frutas de la temporada, brochetas de pollo y res, salsa de la casa.;Cheese, cherry tomatoes, sautéed chorizo, garlic-sautéed shrimp, seasonal fruit, chicken and beef skewers, house sauce.;;26500;;;;;
-Entradas y Tablas;Tabla Sparlatto;Sparlatto Platter;250 gr. lomo vetado, 250 gr. filete, 250 gr. de pollo en aceite de oliva, más papas fritas.;250g ribeye steak, 250g fillet steak, 250g olive-oil chicken, French fries.;;36900;;;;;
-Entrada de ensaladas;Palta Reina;Stuffed Avocado "Reina";Palta rellena con pollo cocido y mayonesa.;Avocado filled with cooked chicken and mayonnaise.;;11900;;;;;
-Entrada de ensaladas;Palta Cardenal;Stuffed Avocado "Cardenal";Palta rellena con camarones ecuatorianos y mayonesa.;Avocado filled with Ecuadorian shrimp and mayonnaise.;;16900;;;;;
-Entrada de ensaladas;Langostinos al Pil-Pil;Prawns Pil-Pil;Langostinos preparados en ajo, perejil y vino blanco.;Prawns cooked with garlic, parsley and white wine.;;16900;;;;;
-Entrada de ensaladas;Ensalada Surtida;Assorted Salad;Consultar verduras del día.;Ask staff for the fresh vegetables of the day.;;3500;;;;;
-Entrada de ensaladas;Ensalada Chilena;Chilean Salad;Tomate, cebolla y cilantro.;Tomatoes, onion and cilantro.;;4800;;;;;
-Entrada de ensaladas;Ensalada Palta-Palmito;Avocado and Palm Hearts Salad;;;;6900;;;;;
-Entrada de ensaladas;Ensalada Palta-Tomate;Avocado and Tomato Salad;;;;6800;;;;;
-Entrada de ensaladas;Hipocalórico (Atún o Pollo);Hypocaloric Salad (Tuna or Chicken);Verduras del día acompañadas de atún o pollo.;Fresh vegetables of the day with tuna or chicken.;;11900;;;;;
-Mejores Platos;Lasaña;Lasagna;;;;11900;;;;
-Mejores Platos;Salmón a la Mantequilla;Butter-Grilled Salmon;;;;20900;;;;
-Mejores Platos;Salmón con Salsa Margarita;Salmon with Margarita Sauce;Surtido de mariscos salteados en mantequilla, cubiertos con salsa blanca, acompañado de papas duquesas.;Assorted seafood sautéed in butter, covered in white sauce, served with duchess potatoes.;;23900;;;;
-Postres;Copa Helado;Large Ice Cream Cup;Helado a elección (consultar sabores disponibles).;Choice of ice cream (ask about available flavors).;;5800;;;;;
-Postres;Copa Helado Pequeña;Small Ice Cream Cup;2 porciones de helado a elección (consultar sabores).;2 scoops of ice cream, your choice (ask about available flavors).;;4500;;;;;
-Postres;Café Helado;Iced Coffee;Helado de vainilla, café con leche, acompañado de crema.;Vanilla ice cream, coffee with milk, served with cream.;;5500;;;;;
-Pastelería;Torta;Cake;Consultar variedad disponible.;Ask server for available flavors.;;4600;;;;;
-Pastelería;Kuchen;Kuchen;Consultar variedad disponible.;Ask server for available flavors.;;3800;;;;;
-Pastelería;Galletas Caseras (100 g);Homemade Cookies (100 g);;;;3900;;;;;
-Pastelería;Panqueque Celestino;Pancake "Celestino";Relleno con manjar.;Filled with dulce de leche.;;3900;;;;;
-Pastelería;Panqueque Alaska;Pancake "Alaska";Relleno con helado y manjar.;Filled with ice cream and dulce de leche.;;5700;;;;;
-Tragos y Licores;Pisco Sour;Pisco Sour;;;;4800;;;;;
-Tragos y Licores;Ramazzotti;Ramazzotti;;;;5900;;;;;
-Tragos y Licores;Aperol;Aperol;;;;5900;;;;;
-Tragos y Licores;Espumante Mediano;Medium Sparkling Wine;;;;8900;;;;;
-Tragos y Licores;Espumante Brut Demi Sec (botella);Brut Demi Sec Sparkling Wine (bottle);;;;13900;;;;;
-Tragos y Licores;Caipirosca;Caipirosca;;;;5500;;;;;
-Tragos y Licores;Caipiriña;Caipirinha;;;;5200;;;;;
-Tragos y Licores;Tequila Margarita;Tequila Margarita;;;;6900;;;;;
-Tragos y Licores;Mojito Frutal;Fruit Mojito;;;;6800;;;;;
-Tragos y Licores;Mojito;Mojito;;;;5900;;;;;
-Tragos y Licores;Whisky Etiqueta Negra;Whisky Black Label;;;;8200;;;;;
-Tragos y Licores;Whisky Etiqueta Roja;Whisky Red Label;;;;6700;;;;;
-Tragos y Licores;Whisky Sour;Whisky Sour;;;;6200;;;;;
-Tragos y Licores;Whisky Jack Daniel's;Whisky Jack Daniel's;;;;6600;;;;;
-Tragos y Licores;Pisco Alto del Carmen;Pisco Alto del Carmen;;;;5900;;;;;
-Tragos y Licores;Pisco Capel 35°;Pisco Capel 35°;;;;4900;;;;;
-Tragos y Licores;Pisco Mistral Barrica Tostada;Pisco Mistral Barrica Tostada;;;;5900;;;;;
-Tragos y Licores;Pisco Mistral Fire;Pisco Mistral Fire;;;;5900;;;;;
-Tragos y Licores;Pisco Mistral Noble;Pisco Mistral Noble;;;;5900;;;;;
-Bebidas;Bebidas (Coca-Cola, Fanta, Sprite, Schweppes);Soft Drinks (Coca-Cola, Fanta, Sprite, Schweppes);;;;2500;;;;;
-Bebidas;Jugos Naturales;Fresh Juices;;;;3900;;;;;
-Bebidas;Limonada Menta Jengibre;Ginger Mint Lemonade;;;;4200;;;;;
-Bebidas;Vinos;Wines;Consultar variedades, precios y tamaños con el mesero.;Ask staff about varieties, prices and sizes.;;;;;;Consultar carta de vinos
-Mejores Platos;Pechuga de Pollo Deshuesada;Grilled Chicken Breast;Sin acompañamiento.;No side dish included.;;11900;;;;;
-Mejores Platos;Pechuga de Pollo Apanada;Grilled Breaded Chicken Breast;Sin acompañamiento.;No side dish included.;;12900;;;;;
-Mejores Platos;Lomo de Res;Beef Tenderloin;250 gr. Sin acompañamiento.;250 g. No side dish included.;;15500;;;;;
-Mejores Platos;Lomo de Res a lo Pobre;Beef Tenderloin "a lo Pobre";250 gr. del mejor lomo vetado, acompañado de cebolla frita, huevo frito y crujientes papas fritas.;250 g. of the best beef steak with fried onions, fried eggs and French fries.;;20500;;;;;
-Mejores Platos;Lomo de Res Mignon;Beef Tenderloin Mignon;250 gr. del mejor lomo vetado, acompañado de papas fritas y tierna salsa de champiñones.;250 g. of the best beef steak with French fries and mushroom sauce.;;20900;;;;;
-Mejores Platos;Filete a lo Pobre;Fillet "a lo Pobre";250 gr. del mejor filete, acompañado de cebolla frita, huevo frito y crujientes papas fritas.;250 g. of the best fillet with fried onions, fried eggs and French fries.;;21400;;;;;
-Mejores Platos;Filete Sparlatto;Fillet Sparlatto;250 gr. del mejor filete envuelto en tocino, montado sobre una cama de champiñones, espárragos y arvejas salteadas, más crujientes papas fritas.;250 g. of the best fillet wrapped in bacon, over a bed of mushrooms, asparagus and sautéed peas, with crispy French fries.;;21900;;;;;
+categoria,nombre_es,nombre_en,descripcion_es,descripcion_en,variante1,precio1,variante2,precio2,variante3,precio3,nota
+Pizzas,Pizza Napolitana,Neapolitan Pizza,"Jamón, queso, tomate, aceitunas, orégano.","Ham, cheese, tomatoes, olives, oregano.",Individual,6500,Mediana,18500,Familiar,19500,
+Pizzas,Pizza Salame,Salami Pizza,"Salame, queso, tomate, aceitunas, orégano.","Salami, cheese, tomatoes, olives, oregano.",Individual,7900,Mediana,19900,Familiar,20900,
+Pizzas,Pizza Camarón,Prawn Pizza,"Queso, camarón, tomates, aceitunas, orégano.","Cheese, prawns, tomatoes, olives, oregano.",Individual,7900,Mediana,19900,Familiar,22900,
+Pizzas,Pizza Árabe,Arabian Pizza,"Crudo de carne magra al limón, queso, tomates, aceitunas, orégano.","Beef tartar, cheese, tomatoes, olives, oregano.",Individual,7900,Mediana,19900,Familiar,20900,
+Pizzas,Pizza Champiñones,Mushroom Pizza,"Queso, champiñón, aceitunas, orégano.","Cheese, mushrooms, olives, oregano.",Individual,7900,Mediana,18900,Familiar,19500,
+Pizzas,Pizza Palmito,Palm Hearts Pizza,"Queso, palmito, aceitunas, orégano.","Cheese, palm hearts, tomatoes, olives, oregano.",Individual,7500,Mediana,18500,Familiar,19500,
+Pizzas,Pizza Ave,Chicken Pizza,"Pollo, queso, tomates, aceitunas, orégano.","Chicken, cheese, tomatoes, olives, oregano.",Individual,6500,Mediana,18500,Familiar,19500,
+Pizzas,Pizza Vegetariana,Vegetarian Pizza,"Queso, maíz, champiñones, porotos verdes.","Cheese, corn, mushrooms, green beans.",Individual,6900,Mediana,18900,Familiar,19900,
+Pizzas,Pizza Tártara,Tartara Pizza,"Queso, carne a la plancha, tomates, aceitunas, orégano.","Cheese, grilled steak, tomatoes, olives, oregano.",Individual,7900,Mediana,19900,Familiar,20900,
+Pizzas,Pizza Surtida,Assorted Pizza,"Queso, cebolla, champiñones, morrón, tocino, aceitunas.","Cheese, onion, mushrooms, capsicum, bacon, olives.",Individual,7500,Mediana,19500,Familiar,20900,
+Pizzas,Pizza Margarita,Margarita Pizza,"Queso, huevo frito, tomate, aceitunas, jamón, orégano.","Cheese, fried egg, tomatoes, olives, ham, oregano.",Individual,7500,Mediana,18500,Familiar,19500,
+Pizzas,Pizza Piña,Pineapple Pizza,"Queso, piña, crema, marrasquino, jamón.","Cheese, pineapple, cream, maraschino, ham.",Individual,7500,Mediana,18500,Familiar,19500,
+Pizzas,Pizza Española,Española Pizza,"Queso, choricillos, tomate, orégano, aceitunas.","Cheese, chorizo, tomatoes, olives, oregano.",Individual,7500,Mediana,19900,Familiar,20500,
+Pizzas,Pizza Mixta,Mixed Pizza,Escoge 2 sabores a elección y arma la combinación de tu gusto.,Choose 2 flavors of your choice and build your own combination.,Mediana,19900,Familiar,20900,,,
+Pizzas,Pizza Mixta Camarón,Mixed Pizza with Prawn,Camarón más 1 sabor a elección.,Prawn plus 1 flavor of your choice.,Mediana,20900,Familiar,22900,,,
+Sandwiches,Churrasco Solo,Plain Grilled Steak,,,,4800,,,,,
+Sandwiches,Churrasco Palta,Grilled Steak with Avocado,,,,6900,,,,,
+Sandwiches,Churrasco Tomate,Grilled Steak with Tomatoes,,,,6900,,,,,
+Sandwiches,Churrasco Tomate Palta,Grilled Steak with Tomatoes and Avocado,,,,7900,,,,,
+Sandwiches,Churrasco Completo,Barbecued Steak Sandwich (Everything),"Carne a la plancha, tomate, palta, lechuga, queso, porotos verdes, mayonesa.","Barbecued steak, tomatoes, avocado, lettuce, cheese, green beans, mayonnaise.",,10900,,,,,
+Sandwiches,Churrasco Sparlatto,Sparlatto Steak Sandwich,"Carne a la plancha, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.","Grilled steak, onion, cheese, grilled bacon, avocado, pickle, toasted buttered bread, French fries.",,15900,,,,,
+Sandwiches,Chacarero,Chacarero Sandwich,"Churrasco, tomates, porotos verdes, ají verde.","Grilled steak, tomatoes, green beans, green chili.",,7900,,,,,
+Sandwiches,Barros Luco,Grilled Steak with Melted Cheese,"Churrasco, queso fundido.","Grilled steak, melted cheese.",,7900,,,,,
+Sandwiches,Barros Jarpa,Ham with Melted Cheese,"Jamón, queso fundido.","Ham, melted cheese.",,7400,,,,,
+Sandwiches,Pollo Palta,Chicken and Avocado,,,,6900,,,,,
+Sandwiches,Pollo Tomate Palta,"Chicken, Tomato and Avocado",,,,7500,,,,,
+Hamburguesas,Hamburguesa Sola,Plain Hamburger,,,,6000,,,,,
+Hamburguesas,Hamburguesa Queso,Cheese Hamburger,,,,8800,,,,,
+Hamburguesas,Hamburguesa Queso Palta,Cheese and Avocado Hamburger,,,,9700,,,,,
+Hamburguesas,Hamburguesa Sparlatto,Sparlatto Hamburger,"Hamburguesa, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.","Hamburger, finely chopped onion, cheese, grilled bacon, avocado, pickles, toasted buttered bread, French fries.",,15900,,,,,
+Agregados,Agregados Fríos,Cold Side Dishes,"Palta, tomate, porotos verdes, lechuga, cebolla, morrón, aceitunas, pepinillo.","Avocado, tomatoes, green beans, lettuce, onion, peppers, olives, pickles.",,,,,,Consultar valor,
+Agregados,Agregados Calientes,Hot Side Dishes,"Champiñones salteados, queso, tocino, jamón.","Sautéed mushrooms, cheese, bacon, ham.",,,,,,Consultar valor,
+Agregados,Porción Papas Fritas,Portion of French Fries,,,,4400,,,,,
+Entradas y Tablas,Empanada de Queso o Pino,"Cheese or ""Pino"" Empanada",,,,7900,,,,,
+Entradas y Tablas,Crudo al Plato,Raw Steak Tartar,"Carne magra molida aliñada con jugo de limón, pimienta blanca, cebolla, cilantro, acompañado de tostadas con mantequilla.","Ground lean beef seasoned with lemon juice, white pepper, onion, cilantro, served with buttered toast.",,17900,,,,,
+Entradas y Tablas,Tabla de Crudos,Raw Steak Tartar Platter,"Mini tostadas rellenas con crudo aliñado con limón, pimienta blanca, cebolla, cilantro.","Mini toasts filled with steak tartar seasoned with lemon, white pepper, onion, cilantro.",,19900,,,,,
+Entradas y Tablas,Tabla para Compartir,Sharing Platter,"Trozos de queso, tomate cherry, choricillos salteados, camarones salteados al ajillo, frutas de la temporada, brochetas de pollo y res, salsa de la casa.","Cheese, cherry tomatoes, sautéed chorizo, garlic-sautéed shrimp, seasonal fruit, chicken and beef skewers, house sauce.",,26500,,,,,
+Entradas y Tablas,Tabla Sparlatto,Sparlatto Platter,"250 gr. lomo vetado, 250 gr. filete, 250 gr. de pollo en aceite de oliva, más papas fritas.","250g ribeye steak, 250g fillet steak, 250g olive-oil chicken, French fries.",,36900,,,,,
+Entrada de ensaladas,Palta Reina,"Stuffed Avocado ""Reina""",Palta rellena con pollo cocido y mayonesa.,Avocado filled with cooked chicken and mayonnaise.,,11900,,,,,
+Entrada de ensaladas,Palta Cardenal,"Stuffed Avocado ""Cardenal""",Palta rellena con camarones ecuatorianos y mayonesa.,Avocado filled with Ecuadorian shrimp and mayonnaise.,,16900,,,,,
+Entrada de ensaladas,Langostinos al Pil-Pil,Prawns Pil-Pil,"Langostinos preparados en ajo, perejil y vino blanco.","Prawns cooked with garlic, parsley and white wine.",,16900,,,,,
+Entrada de ensaladas,Ensalada Surtida,Assorted Salad,Consultar verduras del día.,Ask staff for the fresh vegetables of the day.,,3500,,,,,
+Entrada de ensaladas,Ensalada Chilena,Chilean Salad,"Tomate, cebolla y cilantro.","Tomatoes, onion and cilantro.",,4800,,,,,
+Entrada de ensaladas,Ensalada Palta-Palmito,Avocado and Palm Hearts Salad,,,,6900,,,,,
+Entrada de ensaladas,Ensalada Palta-Tomate,Avocado and Tomato Salad,,,,6800,,,,,
+Entrada de ensaladas,Hipocalórico (Atún o Pollo),Hypocaloric Salad (Tuna or Chicken),Verduras del día acompañadas de atún o pollo.,Fresh vegetables of the day with tuna or chicken.,,11900,,,,,
+Mejores Platos,Lasaña,Lasagna,,,,11900,,,,,
+Mejores Platos,Salmón a la Mantequilla,Butter-Grilled Salmon,,,,20900,,,,,
+Mejores Platos,Salmón con Salsa Margarita,Salmon with Margarita Sauce,"Surtido de mariscos salteados en mantequilla, cubiertos con salsa blanca, acompañado de papas duquesas.","Assorted seafood sautéed in butter, covered in white sauce, served with duchess potatoes.",,23900,,,,,
+Postres,Copa Helado,Large Ice Cream Cup,Helado a elección (consultar sabores disponibles).,Choice of ice cream (ask about available flavors).,,5800,,,,,
+Postres,Copa Helado Pequeña,Small Ice Cream Cup,2 porciones de helado a elección (consultar sabores).,"2 scoops of ice cream, your choice (ask about available flavors).",,4500,,,,,
+Postres,Café Helado,Iced Coffee,"Helado de vainilla, café con leche, acompañado de crema.","Vanilla ice cream, coffee with milk, served with cream.",,5500,,,,,
+Pastelería,Torta,Cake,Consultar variedad disponible.,Ask server for available flavors.,,4600,,,,,
+Pastelería,Kuchen,Kuchen,Consultar variedad disponible.,Ask server for available flavors.,,3800,,,,,
+Pastelería,Galletas Caseras (100 g),Homemade Cookies (100 g),,,,3900,,,,,
+Pastelería,Panqueque Celestino,"Pancake ""Celestino""",Relleno con manjar.,Filled with dulce de leche.,,3900,,,,,
+Pastelería,Panqueque Alaska,"Pancake ""Alaska""",Relleno con helado y manjar.,Filled with ice cream and dulce de leche.,,5700,,,,,
+Tragos y Licores,Pisco Sour,Pisco Sour,,,,4800,,,,,
+Tragos y Licores,Ramazzotti,Ramazzotti,,,,5900,,,,,
+Tragos y Licores,Aperol,Aperol,,,,5900,,,,,
+Tragos y Licores,Espumante Mediano,Medium Sparkling Wine,,,,8900,,,,,
+Tragos y Licores,Espumante Brut Demi Sec (botella),Brut Demi Sec Sparkling Wine (bottle),,,,13900,,,,,
+Tragos y Licores,Caipirosca,Caipirosca,,,,5500,,,,,
+Tragos y Licores,Caipiriña,Caipirinha,,,,5200,,,,,
+Tragos y Licores,Tequila Margarita,Tequila Margarita,,,,6900,,,,,
+Tragos y Licores,Mojito Frutal,Fruit Mojito,,,,6800,,,,,
+Tragos y Licores,Mojito,Mojito,,,,5900,,,,,
+Tragos y Licores,Whisky Etiqueta Negra,Whisky Black Label,,,,8200,,,,,
+Tragos y Licores,Whisky Etiqueta Roja,Whisky Red Label,,,,6700,,,,,
+Tragos y Licores,Whisky Sour,Whisky Sour,,,,6200,,,,,
+Tragos y Licores,Whisky Jack Daniel's,Whisky Jack Daniel's,,,,6600,,,,,
+Tragos y Licores,Pisco Alto del Carmen,Pisco Alto del Carmen,,,,5900,,,,,
+Tragos y Licores,Pisco Capel 35°,Pisco Capel 35°,,,,4900,,,,,
+Tragos y Licores,Pisco Mistral Barrica Tostada,Pisco Mistral Barrica Tostada,,,,5900,,,,,
+Tragos y Licores,Pisco Mistral Fire,Pisco Mistral Fire,,,,5900,,,,,
+Tragos y Licores,Pisco Mistral Noble,Pisco Mistral Noble,,,,5900,,,,,
+Bebidas,"Bebidas (Coca-Cola, Fanta, Sprite, Schweppes)","Soft Drinks (Coca-Cola, Fanta, Sprite, Schweppes)",,,,2500,,,,,
+Bebidas,Jugos Naturales,Fresh Juices,,,,3900,,,,,
+Bebidas,Limonada Menta Jengibre,Ginger Mint Lemonade,,,,4200,,,,,
+Bebidas,Vinos,Wines,"Consultar variedades, precios y tamaños con el mesero.","Ask staff about varieties, prices and sizes.",,,,,,Consultar carta de vinos,
+Mejores Platos,Pechuga de Pollo Deshuesada,Grilled Chicken Breast,Sin acompañamiento.,No side dish included.,,11900,,,,,
+Mejores Platos,Pechuga de Pollo Apanada,Grilled Breaded Chicken Breast,Sin acompañamiento.,No side dish included.,,12900,,,,,
+Mejores Platos,Lomo de Res,Beef Tenderloin,250 gr. Sin acompañamiento.,250 g. No side dish included.,,15500,,,,,
+Mejores Platos,Lomo de Res a lo Pobre,"Beef Tenderloin ""a lo Pobre""","250 gr. del mejor lomo vetado, acompañado de cebolla frita, huevo frito y crujientes papas fritas.","250 g. of the best beef steak with fried onions, fried eggs and French fries.",,20500,,,,,
+Mejores Platos,Lomo de Res Mignon,Beef Tenderloin Mignon,"250 gr. del mejor lomo vetado, acompañado de papas fritas y tierna salsa de champiñones.",250 g. of the best beef steak with French fries and mushroom sauce.,,20900,,,,,
+Mejores Platos,Filete a lo Pobre,"Fillet ""a lo Pobre""","250 gr. del mejor filete, acompañado de cebolla frita, huevo frito y crujientes papas fritas.","250 g. of the best fillet with fried onions, fried eggs and French fries.",,21400,,,,,
+Mejores Platos,Filete Sparlatto,Fillet Sparlatto,"250 gr. del mejor filete envuelto en tocino, montado sobre una cama de champiñones, espárragos y arvejas salteadas, más crujientes papas fritas.","250 g. of the best fillet wrapped in bacon, over a bed of mushrooms, asparagus and sautéed peas, with crispy French fries.",,21900,,,,,
+Sandwiches,Churrasco Italiano,Italian Grilled Steak,"Carne, palta, tomate, mayonesa.","Grilled Steak, avocado, tomato, mayonnaise.",,7900,,,,,

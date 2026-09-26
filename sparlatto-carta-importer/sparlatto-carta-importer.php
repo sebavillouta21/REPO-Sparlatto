@@ -44,6 +44,18 @@ function sparlatto_carta_parse_price($raw) {
 /**
  * Lee el CSV y devuelve un arreglo de filas asociativas.
  */
+/**
+ * Detecta si el CSV usa ";" o "," como separador, mirando la primera línea.
+ * Excel (con configuración regional en español) guarda con ";", pero Google
+ * Sheets y otros programas suelen guardar con "," — así el importador
+ * funciona igual sin importar cuál se haya usado para editar el archivo.
+ */
+function sparlatto_carta_detect_delimiter($primera_linea) {
+    $punto_y_coma = substr_count($primera_linea, ';');
+    $coma = substr_count($primera_linea, ',');
+    return $punto_y_coma >= $coma ? ';' : ',';
+}
+
 function sparlatto_carta_read_csv($path) {
     $rows = array();
     if (!file_exists($path)) {
@@ -55,14 +67,22 @@ function sparlatto_carta_read_csv($path) {
         return $rows;
     }
 
-    $header = fgetcsv($handle, 0, ';');
+    $primera_linea = fgets($handle);
+    if ($primera_linea === false) {
+        fclose($handle);
+        return $rows;
+    }
+    rewind($handle);
+    $delimitador = sparlatto_carta_detect_delimiter($primera_linea);
+
+    $header = fgetcsv($handle, 0, $delimitador);
     if ($header === false) {
         fclose($handle);
         return $rows;
     }
     $header = array_map('trim', $header);
 
-    while (($line = fgetcsv($handle, 0, ';')) !== false) {
+    while (($line = fgetcsv($handle, 0, $delimitador)) !== false) {
         if (count($line) === 1 && trim($line[0]) === '') {
             continue; // fila vacía
         }
