@@ -53,7 +53,7 @@ Un recorrido por los detalles de decoración que puedes encontrar en nuestro sal
 </button>
 <div class="relative flex-1 min-w-0 overflow-hidden">
 <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 bg-gradient-to-r from-brand-cream to-transparent z-10" id="decorThumbFadeLeft"></div>
-<div class="flex items-center gap-3 overflow-x-auto no-scrollbar scroll-smooth px-1" id="decorThumbs">
+<div class="flex items-center gap-3 overflow-x-auto no-scrollbar scroll-smooth px-1 cursor-grab select-none" id="decorThumbs">
 <?php foreach ($fotos_decoracion as $i => $url) : ?>
 <button class="decor-thumb shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden border-2 <?php echo $i === 0 ? 'border-brand-primary' : 'border-transparent'; ?> transition-all" data-index="<?php echo (int) $i; ?>" type="button">
 <img alt="" class="w-full h-full object-cover">
@@ -74,6 +74,46 @@ Un recorrido por los detalles de decoración que puedes encontrar en nuestro sal
 
 <?php if (!empty($fotos_decoracion) && count($fotos_decoracion) > 1) : ?>
 <script>
+/**
+ * Permite arrastrar un carrusel horizontal con el mouse (clic sostenido),
+ * igual que un swipe táctil.
+ */
+function sparlattoHabilitarArrastre(el) {
+    var activo = false;
+    var movido = false;
+    var startX = 0;
+    var startScroll = 0;
+
+    el.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+        activo = true;
+        movido = false;
+        startX = e.pageX;
+        startScroll = el.scrollLeft;
+        el.classList.add('cursor-grabbing');
+    });
+
+    window.addEventListener('mouseup', function () {
+        if (!activo) return;
+        activo = false;
+        el.classList.remove('cursor-grabbing');
+    });
+
+    window.addEventListener('mousemove', function (e) {
+        if (!activo) return;
+        var delta = e.pageX - startX;
+        if (Math.abs(delta) > 5) movido = true;
+        el.scrollLeft = startScroll - delta;
+    });
+
+    el.addEventListener('click', function (e) {
+        if (movido) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    }, true);
+}
+
 (function () {
     var fotos = <?php echo wp_json_encode(array_values($fotos_decoracion)); ?>;
     var current = 0;
@@ -89,6 +129,8 @@ Un recorrido por los detalles de decoración que puedes encontrar en nuestro sal
     var thumbNext = document.getElementById('decorThumbNext');
     var thumbFadeLeft = document.getElementById('decorThumbFadeLeft');
     var thumbFadeRight = document.getElementById('decorThumbFadeRight');
+
+    if (thumbTrack) sparlattoHabilitarArrastre(thumbTrack);
 
     thumbs.forEach(function (thumb, i) {
         var img = thumb.querySelector('img');
