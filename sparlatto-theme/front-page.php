@@ -8,7 +8,7 @@ get_header();
 <div class="absolute inset-0">
 <img alt="Pizza artesanal Sparlatto recién horneada" class="w-full h-full object-cover" style="object-position: 68% center;" src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/pizzainicial.jpg'); ?>">
 <div class="absolute inset-0 bg-gradient-to-r from-brand-charcoal via-brand-charcoal/80 to-brand-charcoal/10"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal via-brand-charcoal/60 via-35% to-transparent"></div>
 </div>
 <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-16 lg:py-24 w-full">
 <div class="max-w-2xl flex flex-col items-start gap-6">
@@ -35,6 +35,131 @@ get_header();
 </div>
 </div>
 </div>
+</section>
+<!-- GALERÍA DE PLATOS REALES -->
+<section class="py-20 bg-brand-cream" id="galeria-platos">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<div class="pb-8">
+<span class="text-[11px] font-bold uppercase tracking-[0.25em] text-brand-primary block mb-1">Desde Nuestra Cocina</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-brand-charcoal">
+              Algunos de Nuestros Platos
+            </h2>
+<p class="text-brand-muted text-sm sm:text-base mt-1">Un vistazo real a lo que preparamos cada día en Sparlatto.</p>
+</div>
+<?php
+$galeria_platos = array(
+    array('archivo' => '1.jpeg', 'nombre' => 'Filete Sparlatto', 'desc' => '250 gr. del mejor filete envuelto en tocino, montado sobre una cama de champiñones, espárragos y arvejas salteadas, más crujientes papas fritas.'),
+    array('archivo' => '2.jpeg', 'nombre' => 'Aperol', 'desc' => ''),
+    array('archivo' => '3.jpeg', 'nombre' => 'Empanadas de Queso', 'desc' => ''),
+    array('archivo' => '4.jpeg', 'nombre' => 'Tabla de Crudo', 'desc' => 'Mini tostadas rellenas con crudo aliñado con limón, pimienta blanca, cebolla, cilantro.'),
+    array('archivo' => '6.jpeg', 'nombre' => 'Pizza Camarón', 'desc' => 'Queso, camarón, tomates, aceitunas, orégano.'),
+    array('archivo' => '7.jpeg', 'nombre' => 'Hamburguesa Sparlatto', 'desc' => 'Hamburguesa, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.'),
+    array('archivo' => '8.jpeg', 'nombre' => 'Variedad de Cervezas', 'desc' => ''),
+    array('archivo' => '9.jpeg', 'nombre' => 'Pizza Surtida', 'desc' => 'Queso, cebolla, champiñones, morrón, tocino, aceitunas.'),
+    array('archivo' => '10.jpeg', 'nombre' => 'Lasaña', 'desc' => ''),
+);
+?>
+<div class="relative flex items-center gap-1">
+<button aria-label="Ver platos anteriores" class="food-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-borderLight transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="-1" id="foodScrollLeft">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</button>
+<div class="relative flex-1 min-w-0 overflow-hidden">
+<div class="pointer-events-none absolute left-0 top-0 bottom-0 w-10 bg-gradient-to-r from-brand-cream to-transparent z-10" id="foodFadeLeft"></div>
+<div class="flex items-stretch gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2 cursor-grab select-none" id="foodGalleryTrack">
+<?php foreach ($galeria_platos as $plato) : ?>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="<?php echo esc_attr($plato['nombre']); ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/algunascomidas/' . $plato['archivo']); ?>">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight"><?php echo esc_html($plato['nombre']); ?></p>
+<?php if (!empty($plato['desc'])) : ?>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5"><?php echo esc_html($plato['desc']); ?></p>
+<?php endif; ?>
+</div>
+</div>
+<?php endforeach; ?>
+</div>
+<div class="pointer-events-none absolute right-0 top-0 bottom-0 w-10 bg-gradient-to-l from-brand-cream to-transparent z-10" id="foodFadeRight"></div>
+</div>
+<button aria-label="Ver más platos" class="food-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-borderLight transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="1" id="foodScrollRight">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</div>
+</div>
+<script>
+/**
+ * Permite arrastrar un carrusel horizontal con el mouse (clic sostenido),
+ * igual que un swipe táctil. Se reutiliza en todos los carruseles del sitio.
+ */
+function sparlattoHabilitarArrastre(el) {
+    var activo = false;
+    var movido = false;
+    var startX = 0;
+    var startScroll = 0;
+
+    el.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+        activo = true;
+        movido = false;
+        startX = e.pageX;
+        startScroll = el.scrollLeft;
+        el.classList.add('cursor-grabbing');
+    });
+
+    window.addEventListener('mouseup', function () {
+        if (!activo) return;
+        activo = false;
+        el.classList.remove('cursor-grabbing');
+    });
+
+    window.addEventListener('mousemove', function (e) {
+        if (!activo) return;
+        var delta = e.pageX - startX;
+        if (Math.abs(delta) > 5) movido = true;
+        el.scrollLeft = startScroll - delta;
+    });
+
+    el.addEventListener('click', function (e) {
+        if (movido) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    }, true);
+}
+
+(function () {
+    var track = document.getElementById('foodGalleryTrack');
+    var scrollLeft = document.getElementById('foodScrollLeft');
+    var scrollRight = document.getElementById('foodScrollRight');
+    var fadeLeft = document.getElementById('foodFadeLeft');
+    var fadeRight = document.getElementById('foodFadeRight');
+    if (!track) return;
+
+    sparlattoHabilitarArrastre(track);
+
+    function updateUI() {
+        var maxScroll = track.scrollWidth - track.clientWidth;
+        var atStart = track.scrollLeft <= 4;
+        var atEnd = track.scrollLeft >= maxScroll - 4;
+        if (scrollLeft) scrollLeft.disabled = atStart;
+        if (scrollRight) scrollRight.disabled = maxScroll <= 4 || atEnd;
+        if (fadeLeft) fadeLeft.classList.toggle('hidden', atStart);
+        if (fadeRight) fadeRight.classList.toggle('hidden', maxScroll <= 4 || atEnd);
+    }
+
+    [scrollLeft, scrollRight].forEach(function (btn) {
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var dir = parseInt(btn.dataset.dir, 10);
+            track.scrollBy({ left: dir * 280, behavior: 'smooth' });
+        });
+    });
+
+    track.addEventListener('scroll', updateUI);
+    window.addEventListener('resize', updateUI);
+    updateUI();
+})();
+</script>
 </section>
 <!-- MENÚ INTERACTIVO & CARTA DIGITAL -->
 <section class="py-24 bg-white border-y border-brand-border/60" id="carta-digital">
@@ -82,7 +207,7 @@ function sparlatto_home_categoria_img($slug) {
 </button>
 <div class="relative flex-1 min-w-0 overflow-hidden">
 <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-10 bg-gradient-to-r from-white to-transparent z-10" id="homeCatFadeLeft"></div>
-<div class="flex items-stretch gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2" id="homeCatTrack">
+<div class="flex items-stretch gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 cursor-grab select-none" id="homeCatTrack">
 <?php foreach ($categorias_home as $cat) :
     $img_rel = sparlatto_home_categoria_img($cat['slug']);
     ?>
@@ -115,6 +240,8 @@ function sparlatto_home_categoria_img($slug) {
     var fadeLeft = document.getElementById('homeCatFadeLeft');
     var fadeRight = document.getElementById('homeCatFadeRight');
     if (!track) return;
+
+    sparlattoHabilitarArrastre(track);
 
     function updateUI() {
         var maxScroll = track.scrollWidth - track.clientWidth;

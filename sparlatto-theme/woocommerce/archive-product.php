@@ -81,14 +81,14 @@ Pizzas de horno, sándwiches, hamburguesas, tablas para compartir y mucho más. 
 </button>
 <div class="relative flex-1 min-w-0 overflow-hidden">
 <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-6 bg-gradient-to-r from-brand-cream to-transparent z-10" id="catFadeLeft"></div>
-<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 scroll-smooth" id="catPillsTrack">
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 scroll-smooth cursor-grab select-none" id="catPillsTrack">
 <button class="cat-pill active-cat shrink-0 px-4 py-2 rounded-full text-xs font-semibold transition-all flex items-center gap-2 bg-brand-primary text-white shadow-sm" data-cat="all">
 <span>Toda la Carta</span>
 <span class="cat-badge px-1.5 py-0.5 rounded-full bg-white/20 text-[10px] font-bold"><?php echo (int) $carta_total_productos; ?></span>
 </button>
 <?php foreach ($carta_bloques as $bloque) : ?>
 <button class="cat-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium transition-all flex items-center gap-2 bg-white text-brand-muted hover:text-brand-charcoal border border-brand-border hover:border-brand-primary/30" data-cat="<?php echo esc_attr($bloque['slug']); ?>">
-<span class="material-symbols-outlined text-[16px] text-brand-primary"><?php echo esc_html($bloque['icon']); ?></span>
+<span class="cat-icon material-symbols-outlined text-[16px] text-brand-primary"><?php echo esc_html($bloque['icon']); ?></span>
 <span><?php echo esc_html($bloque['name']); ?></span>
 <span class="cat-badge px-1.5 py-0.5 rounded-full bg-brand-borderLight text-brand-muted text-[10px] font-bold"><?php echo count($bloque['products']); ?></span>
 </button>
@@ -187,6 +187,46 @@ Pizzas de horno, sándwiches, hamburguesas, tablas para compartir y mucho más. 
 </main>
 
 <script>
+/**
+ * Permite arrastrar un carrusel horizontal con el mouse (clic sostenido),
+ * igual que un swipe táctil.
+ */
+function sparlattoHabilitarArrastre(el) {
+    var activo = false;
+    var movido = false;
+    var startX = 0;
+    var startScroll = 0;
+
+    el.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+        activo = true;
+        movido = false;
+        startX = e.pageX;
+        startScroll = el.scrollLeft;
+        el.classList.add('cursor-grabbing');
+    });
+
+    window.addEventListener('mouseup', function () {
+        if (!activo) return;
+        activo = false;
+        el.classList.remove('cursor-grabbing');
+    });
+
+    window.addEventListener('mousemove', function (e) {
+        if (!activo) return;
+        var delta = e.pageX - startX;
+        if (Math.abs(delta) > 5) movido = true;
+        el.scrollLeft = startScroll - delta;
+    });
+
+    el.addEventListener('click', function (e) {
+        if (movido) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    }, true);
+}
+
 (function () {
     var activeCategory = 'all';
     var searchQuery = '';
@@ -226,19 +266,29 @@ Pizzas de horno, sándwiches, hamburguesas, tablas para compartir y mucho más. 
         btn.addEventListener('click', function () {
             catPills.forEach(function (b) {
                 b.classList.remove('bg-brand-primary', 'text-white', 'active-cat');
-                b.classList.add('bg-white', 'text-brand-muted');
+                b.classList.add('bg-white', 'text-brand-muted', 'hover:text-brand-charcoal', 'hover:border-brand-primary/30');
                 var badge = b.querySelector('.cat-badge');
                 if (badge) {
                     badge.classList.remove('bg-white/20', 'text-white');
                     badge.classList.add('bg-brand-borderLight', 'text-brand-muted');
                 }
+                var icon = b.querySelector('.cat-icon');
+                if (icon) {
+                    icon.classList.remove('text-white');
+                    icon.classList.add('text-brand-primary');
+                }
             });
             btn.classList.add('bg-brand-primary', 'text-white', 'active-cat');
-            btn.classList.remove('bg-white', 'text-brand-muted');
+            btn.classList.remove('bg-white', 'text-brand-muted', 'hover:text-brand-charcoal', 'hover:border-brand-primary/30');
             var activeBadge = btn.querySelector('.cat-badge');
             if (activeBadge) {
                 activeBadge.classList.add('bg-white/20', 'text-white');
                 activeBadge.classList.remove('bg-brand-borderLight', 'text-brand-muted');
+            }
+            var activeIcon = btn.querySelector('.cat-icon');
+            if (activeIcon) {
+                activeIcon.classList.remove('text-brand-primary');
+                activeIcon.classList.add('text-white');
             }
             activeCategory = btn.dataset.cat;
             applyFilters();
@@ -251,6 +301,8 @@ Pizzas de horno, sándwiches, hamburguesas, tablas para compartir y mucho más. 
     var catScrollRight = document.getElementById('catScrollRight');
     var catFadeLeft = document.getElementById('catFadeLeft');
     var catFadeRight = document.getElementById('catFadeRight');
+
+    if (catTrack) sparlattoHabilitarArrastre(catTrack);
 
     function updateCatScrollUI() {
         if (!catTrack) return;
