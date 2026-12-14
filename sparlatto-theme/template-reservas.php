@@ -31,7 +31,7 @@ get_header();
 <span class="material-symbols-outlined text-brand-accent text-xl mt-0.5">schedule</span>
 <div>
 <p class="font-semibold text-brand-charcoal">Horarios del Restaurante</p>
-<p class="text-brand-muted text-xs">Lunes a Sábado: 10:00 a 23:30 hrs<br>Domingo: 12:00 a 18:00 hrs</p>
+<p class="text-brand-muted text-xs">Lunes a Sábado: 10:00 a 23:30 hrs<br>Domingo: Cerrado</p>
 </div>
 </div>
 <div class="flex items-start gap-3">
